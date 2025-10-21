@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinese Beef and Onion Stir Fry</title>
+    <meta name="description" content="Chinese Beef and Onion Stir Fry - Get FULL Recipe">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #ff751f 0%, #ff6200ff 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 25px;
+            padding: 50px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+            text-align: center;
+            max-width: 700px;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            animation: slideUp 0.6s ease-out;
+        }
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #ff751f 0%, #ff6200ff);
+        }
+        .header {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .blog-logo {
+            width: 120px;
+            height: auto;
+            max-height: 80px;
+            margin: 0 auto 20px;
+            display: block;
+            object-fit: contain;
+        }
+        .site-title {
+            font-size: 3em;
+            color: #333;
+            margin: 0;
+            font-weight: 700;
+        }
+        .image-container {
+            margin-bottom: 40px;
+        }
+        .main-image {
+            max-width: 100%;
+            max-height: 450px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            cursor: pointer;
+            transition: all 0.4s ease;
+            object-fit: cover;
+        }
+        .main-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        .button-container {
+            margin-top: 40px;
+        }
+        .action-button {
+            display: inline-block;
+            padding: 20px 50px;
+            font-size: 22px;
+            font-weight: bold;
+            background: linear-gradient(135deg, #ff751f 0%, #ff6200ff 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 35px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .action-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            .blog-logo {
+                width: 80px;
+                max-height: 60px;
+            }
+            .site-title {
+                font-size: 2em;
+            }
+            .action-button {
+                padding: 15px 30px;
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="data:image/png;base64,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" alt="Blog Logo" class="blog-logo">
+            <h1 class="site-title">Chinese Beef and Onion Stir Fry</h1>
+        </div>
+        <div class="image-container">
+            <a href="https://savortherecipes.com/chinese-beef-and-onion-stir-fry/" target="_blank" rel="noopener">
+                <img src="https://raw.githubusercontent.com/jemswood777/image-hosting/main/images/image_6.png" alt="Chinese Beef and Onion Stir Fry - Image 6" class="main-image">
+            </a>
+        </div>
+        <div class="button-container">
+            <a href="https://savortherecipes.com/chinese-beef-and-onion-stir-fry/" target="_blank" rel="noopener" class="action-button">
+                Get FULL Recipe
+            </a>
+        </div>
+    </div>
+</body>
+</html>
